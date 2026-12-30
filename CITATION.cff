@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the version of OpenGCMC used in your calculations."
+type: software
+title: "OpenGCMC"
+authors:
+  - name: "OpenGCMC contributors"
+version: "1.0.0+lr.1"
+repository-code: "https://github.com/Tongji-SESE-GuLab/OpenGCMC"
+license: MIT

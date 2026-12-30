@@ -1,0 +1,29 @@
+[
+  {
+    "pressure_Pa": 100000.0,
+    "mole_fractions": [
+      1.0
+    ],
+    "fugacity_coefficients": [
+      0.9957385348108995
+    ]
+  },
+  {
+    "pressure_Pa": 3500000.0,
+    "mole_fractions": [
+      1.0
+    ],
+    "fugacity_coefficients": [
+      0.857203903373394
+    ]
+  },
+  {
+    "pressure_Pa": 10000000.0,
+    "mole_fractions": [
+      1.0
+    ],
+    "fugacity_coefficients": [
+      0.6177776406576283
+    ]
+  }
+]

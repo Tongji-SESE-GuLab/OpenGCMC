@@ -1,0 +1,157 @@
+{
+  "schema": "poremc-v1",
+  "description": "Co(TPT)(TATBA) SF6/N2 at 0.1 bar, short fixed-budget example",
+  "temperature_K": 298.15,
+  "host": {
+    "cif": "Co_TPT_TATBA.cif",
+    "force_field": "framework.json",
+    "charge_source": "cif"
+  },
+  "species": [
+    {
+      "name": "SF6",
+      "sigma": [
+        3.228,
+        2.947,
+        2.947,
+        2.947,
+        2.947,
+        2.947,
+        2.947
+      ],
+      "epsilon": [
+        165.14,
+        27.02,
+        27.02,
+        27.02,
+        27.02,
+        27.02,
+        27.02
+      ],
+      "charge": [
+        0.66,
+        -0.11,
+        -0.11,
+        -0.11,
+        -0.11,
+        -0.11,
+        -0.11
+      ],
+      "rigid_positions": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.564,
+          0.0,
+          0.0
+        ],
+        [
+          -1.564,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.564,
+          0.0
+        ],
+        [
+          0.0,
+          -1.564,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.564
+        ],
+        [
+          0.0,
+          0.0,
+          -1.564
+        ]
+      ],
+      "molar_mass": 146.05041897799998
+    },
+    {
+      "name": "N2",
+      "sigma": [
+        1.0,
+        3.31,
+        3.31
+      ],
+      "epsilon": [
+        0.0,
+        36.0,
+        36.0
+      ],
+      "charge": [
+        0.964,
+        -0.482,
+        -0.482
+      ],
+      "rigid_positions": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -0.55
+        ],
+        [
+          0.0,
+          0.0,
+          0.55
+        ]
+      ],
+      "molar_mass": 28.014
+    }
+  ],
+  "potential": {
+    "algorithm": "cached",
+    "coulomb": "ewald",
+    "cutoff_A": 12.0,
+    "alpha": 0.265,
+    "kmax": 7,
+    "shifted": true,
+    "threads": 1
+  },
+  "reservoir": {
+    "pressure_Pa": 10000,
+    "mole_fractions": [
+      0.1,
+      0.9
+    ],
+    "fugacity_coefficients": [
+      0.9993234333593082,
+      0.999961525655668
+    ]
+  },
+  "sampling": {
+    "seed": 183611,
+    "steps": 20000,
+    "burnin": 4000,
+    "sample_every": 40,
+    "record_energy": false,
+    "move_weights": {
+      "insert": 0.25,
+      "delete": 0.25,
+      "translate": 0.2,
+      "rotate": 0.1,
+      "regrow": 0.2
+    },
+    "species_probabilities": [
+      0.5,
+      0.5
+    ],
+    "max_translation": 1.0,
+    "max_rotation": 0.5,
+    "host_field_cache": ".poremc_cache"
+  }
+}

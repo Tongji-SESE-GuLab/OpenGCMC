@@ -1,0 +1,109 @@
+{
+  "schema": "poremc-v1",
+  "description": "Co(TPT)(TATBA) CO2/CH4 at 0.1 bar, short fixed-budget example",
+  "temperature_K": 298.15,
+  "host": {
+    "cif": "Co_TPT_TATBA.cif",
+    "force_field": "framework.json",
+    "charge_source": "cif"
+  },
+  "species": [
+    {
+      "name": "CO2",
+      "sigma": [
+        2.8,
+        3.05,
+        3.05
+      ],
+      "epsilon": [
+        27,
+        79,
+        79
+      ],
+      "charge": [
+        0.7,
+        -0.35,
+        -0.35
+      ],
+      "rigid_positions": [
+        [
+          0.0,
+          0.0,
+          0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.16
+        ],
+        [
+          0.0,
+          0.0,
+          1.16
+        ]
+      ],
+      "molar_mass": 44.0095
+    },
+    {
+      "name": "CH4",
+      "sigma": [
+        3.73
+      ],
+      "epsilon": [
+        148
+      ],
+      "charge": [
+        0
+      ],
+      "rigid_positions": [
+        [
+          0.0,
+          0.0,
+          0
+        ]
+      ],
+      "molar_mass": 16.04246
+    }
+  ],
+  "potential": {
+    "algorithm": "cached",
+    "coulomb": "ewald",
+    "cutoff_A": 12.0,
+    "alpha": 0.265,
+    "kmax": 7,
+    "shifted": true,
+    "threads": 1
+  },
+  "reservoir": {
+    "pressure_Pa": 10000,
+    "mole_fractions": [
+      0.4,
+      0.6
+    ],
+    "fugacity_coefficients": [
+      0.9994734590649194,
+      0.9997867749895772
+    ]
+  },
+  "sampling": {
+    "seed": 183611,
+    "steps": 20000,
+    "burnin": 4000,
+    "sample_every": 40,
+    "record_energy": false,
+    "move_weights": {
+      "insert": 0.25,
+      "delete": 0.25,
+      "translate": 0.2,
+      "rotate": 0.1,
+      "regrow": 0.2
+    },
+    "species_probabilities": [
+      0.5,
+      0.5
+    ],
+    "max_translation": 1.0,
+    "max_rotation": 0.5,
+    "host_field_cache": ".poremc_cache"
+  }
+}

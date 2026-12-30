@@ -1,0 +1,31 @@
+{
+  "source": "examples/dense/IRMOF-1_CO2_CUDA.json",
+  "override": {
+    "dense_kernel": "cpp"
+  },
+  "seed": 62218,
+  "temperature_K": 323.0,
+  "pressure_Pa": 10000000.0,
+  "warmup": 200000,
+  "attempt": 200050,
+  "edge_A": 25.832,
+  "grid": 32,
+  "radius_A": 3.069396,
+  "eligible": 19840,
+  "available": 2519,
+  "remaining": 2422,
+  "inserted_voxel": [
+    2,
+    16,
+    8
+  ],
+  "before_count": 141,
+  "after_count": 142,
+  "reference_delta_over_kB_K": -1375.7624725760197,
+  "target_delta_over_kB_K": -1477.2509995483397,
+  "energy_difference_check_K": -3.6561687011271715e-10,
+  "activities_A3": [
+    0.0013853081228333943
+  ],
+  "cavity_probability": 0.95
+}

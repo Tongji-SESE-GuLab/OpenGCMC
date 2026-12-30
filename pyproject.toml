@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opengcmc"
+dynamic = ["version"]
+description = "Locality-resolved grand canonical Monte Carlo for adsorption in porous materials"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+cuda = ["cupy-cuda12x>=13"]
+ml = ["torch>=2.2", "ase>=3.22"]
+ml-mace = ["mace-torch[polar]>=0.3.17,<1"]
+ml-mattersim = ["mattersim>=1.2.5,<2"]
+ml-dispersion = ["dftd3>=1.7", "dftd4>=4.3"]
+mcp = ["mcp>=1.10,<2"]
+
+[project.scripts]
+opengcmc = "poremc.cli:main"
+opengcmc-mcp = "poremc.mcp:main"
+poremc = "poremc.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Tongji-SESE-GuLab/OpenGCMC"
+Repository = "https://github.com/Tongji-SESE-GuLab/OpenGCMC"
+Issues = "https://github.com/Tongji-SESE-GuLab/OpenGCMC/issues"
+
+[tool.setuptools]
+packages = ["poremc"]
+
+[tool.setuptools.dynamic]
+version = {attr = "poremc.__version__"}
+
+[tool.setuptools.package-data]
+poremc = ["*.so", "*.dylib", "*.dll", "*.cu"]

@@ -1,0 +1,8 @@
+include LICENSE README.md agent.md CITATION.cff
+recursive-include native *.py *.cpp *.h *.cu *.cuh *.rs
+recursive-include examples *.json *.cif
+recursive-include tools *.py *.cpp *.cu
+recursive-include tests *.py *.cpp *.bin *.gpu *.json
+recursive-include benchmarks *.md *.py *.csv *.json *.cif *.npz
+recursive-exclude * __pycache__ *.pyc
+recursive-exclude poremc *.so *.dylib *.dll
